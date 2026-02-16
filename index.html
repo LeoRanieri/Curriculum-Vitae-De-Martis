@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Il mio Curriculum Vitae</title>
+    <link rel="stylesheet" href="STYLE.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+                                                              
+<body class="corpo-indice">
+
+<header>
+    <a href="https://www.itisgalilei.edu.it" target="_blank">
+        <img src="logo-polo-2019.png" alt="Logo della scuola">
+    </a>
+</header>
+<nav>
+    <ul>
+        <li><a href="https://www.itisgalilei.edu.it" target="_blank"><i class="fas fa-home"></i>Home</a></li>
+        <li><a href="contatti.html"><i class="fas fa-envelope"></i>Contatti</a></li>
+        <li><a href="#"><i class="fas fa-ellipsis-h"></i>Altro</a></li>
+    </ul>
+</nav>
+
+<hr class="barra-orizzontale">
+
+<div class="contenitore-principale">
+    <aside class="barra-laterale">
+        <h3>link utili</h3>
+        <ul>
+            <li><a href="https://classroom.google.com/" target="_blank"><i class="fas fa-graduation-cap"></i>classroom</a></li>
+            <li><a href="https://www.punto-informatico.it" target="_blank"><i class="fas fa-info-circle"></i>sito informativo</a></li>
+        </ul>
+        <div class="widget-tweet">
+            <h4>Tweet Recenti</h4>
+            <a class="twitter-timeline" href="https://twitter.com/EEtimes?ref_src=twsrc%5Etfw" data-tweet-limit="3">Tweets by @EEtimes</a>
+        </div>
+    </aside>
+    <div class="contenitore-cv">
+    <h1> Manuel Demartis</h1>
+    <h2> <em>curriculum vitae</em></h2>
+
+    <section class="sezione-cv">
+        <h2>Profilo Professionale</h2>
+        <p>Studente</p>
+    </section>
+
+    <section class="sezione-cv">
+        <h2>Istruzione</h2>
+        <div class="cv-entry">
+            <h3>Istituto Tecnico Industriale - ITIS Galilei</h3>
+            <p>Anno 2022-2023 </p>
+            <p>Indirizzo: Informatica e Telecomunicazioni art. Informatica</p>
+        </div>
+    </section>
+
+    <section class="sezione-cv">
+        <h2>Competenze</h2>
+        <ul>
+            <li>HTML e CSS</li>
+            <li>C++</li>
+            <li>JavaScript</li>
+            <li>Certificazione Cisco CCNA 1</li>
+           
+        </ul>
+    </section>
+
+    <section class="sezione-cv">
+        <h2>Progetti</h2>
+        <div class="voce-cv">
+            <h3>Sito Web Personale</h3>
+            <p>Realizzazione di un sito web per il curriculum vitae con HTML, CSS e JavaScript.</p>
+            <p>Realizzazione di una app in java per simulare battaglie a turni</p>
+        </div>
+         <section class="sezione-cv">
+    <h2> Lingue </h2>
+    <ul>
+        <li>Italiano (madrelingua)</li>
+        <li>Inglese (B2 con certificazione presso campbridge)</li>
+ </section>
+        <section class="sezione-cv">
+            <h2>Hobby e Interessi</h2>
+            <ul> 
+                <li>Sport, basket</li>
+                <li>I videogiochi</li>
+                <li>Programmazione di piccole app</li>
+            </ul>
+        </section>
+    </div>
+</div>
+ 
+
+
+
+ </section>
+<footer>
+    <div class="contenuto-footer">
+        <div class="sezione-footer">
+            <p>Autorizzo il trattamento dei  dati personali secondo le modalità indicate nell'<a href="https://eur-lex.europa.eu/IT/legal-content/summary/data-protection-in-the-electronic-communications-sector.html">informativa sulla privacy</a> ai sensi del GDPR.</p>
+        </div>
+        <div class="sezione-footer">
+            <p><small>Ultima modifica: <span id="last-modified"></span></small></p>
+        </div>
+    </div>
+    <div class="footer-inferiore">
+        <p>&copy; 2026 Manuel Demartis. Tutti i diritti riservati.</p>
+    </div>
+</footer>
+
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+<script>
+   
+    document.getElementById('last-modified').textContent = new Date(document.lastModified).toLocaleDateString('it-IT', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+    });
+</script>
+
+</body>
+</html>
